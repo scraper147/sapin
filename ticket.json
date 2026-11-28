@@ -1,8 +1,8 @@
 {
  "format": "agri-garden-caisse/ticket",
  "formatVersion": 1,
- "version": 15,
- "majLe": "2026-11-28T18:13:58.484Z",
+ "version": 16,
+ "majLe": "2026-11-28T18:14:00.567Z",
  "majPar": "admin",
  "ticket": {
   "logoTaille": "moyen",
@@ -23,7 +23,7 @@
   "afficher": {
    "numero": true,
    "date": true,
-   "pdv": false,
+   "pdv": true,
    "nbArticles": true,
    "paiement": true,
    "rendu": true
