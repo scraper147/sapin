@@ -1,8 +1,8 @@
 {
  "format": "agri-garden-caisse/offres",
  "formatVersion": 1,
- "version": 1,
- "majLe": "2026-11-27T07:54:29.417Z",
+ "version": 2,
+ "majLe": "2026-12-07T07:43:38.994Z",
  "majPar": "admin",
  "offres": [
   {
@@ -17,7 +17,7 @@
    "maxParVente": 1,
    "du": "",
    "au": "",
-   "actif": true,
+   "actif": false,
    "prixNormal": 5,
    "creeLe": "2026-11-27T07:54:29.051Z"
   }
