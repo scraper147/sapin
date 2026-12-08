@@ -70,6 +70,10 @@ Une fois configurée :
 - Fichier : `<GH_DOSSIER>/ventes/AAAA-MM-JJ_<point de vente>_<nom>_<appareil>.json` (même contenu que l'export ; sous-dossier `ventes/` depuis la v42, avant à la racine de `<GH_DOSSIER>/` : à la mise à jour, chaque jour encore sur la tablette et déjà envoyé est renvoyé dans `ventes/` et l'ancien fichier supprimé ; les jours plus anciens restent à l'ancien emplacement, l'App admin lit les deux) ; l'identifiant de l'appareil évite que deux tablettes du même point de vente s'écrasent ; chaque envoi remplace le fichier de cette tablette pour ce jour. Si le point de vente de la tablette change, l'ancien fichier du jour est supprimé.
 - Un jour envoyé compte comme exporté : il peut ensuite être effacé de la tablette.
 
+## Changer le point de vente d'une tablette (v51)
+
+**Paramètres de la tablette** affiche le stand de la tablette et un bouton **Changer de stand**. Ce bouton demande le **code patron** à 4 chiffres (le même que la remise ticket ; 5 codes faux → blocage 60 s) ; code juste → la liste des stands s'affiche, on choisit, puis **Enregistrer**. Une tablette neuve (sans stand) affiche directement la liste, sans code.
+
 ## Raccourci et article libre
 
 À côté des onglets de la caisse, un bouton **raccourci** ajoute directement un article du catalogue au panier (aujourd'hui « Croix en bois »). Il est désigné par son identifiant : `var RACCOURCI_ID = 'a1';` en haut du script. Si cet article est absent ou désactivé dans le catalogue, le bouton « + Article libre » reprend sa place. L'**article libre** (libellé et prix tapés) se trouve dans **⋮ → Article libre**.
@@ -219,7 +223,7 @@ Les ventes, l'export et le catalogue fonctionnent de la même façon sur les deu
 
 Remplacez les fichiers sur GitHub (**Add file → Upload files**, puis **Commit**) : `index.html`, `sw.js`, `README.md` (et `manifest.webmanifest` / `icons` s'ils ont changé). **Jamais `catalogue.json`** : il appartient à l'app Admin.
 Les tablettes prennent la nouvelle version la prochaine fois qu'elles ouvrent l'app avec du réseau.
-**À chaque nouvelle version, augmentez le numéro de cache dans `sw.js`** (actuellement `var CACHE = PREFIX + 'v49';` → `'v50'`…), ainsi que `APP_VERSION` en haut de `index.html` (affichée sur l'accueil), sans changer le préfixe.
+**À chaque nouvelle version, augmentez le numéro de cache dans `sw.js`** (actuellement `var CACHE = PREFIX + 'v51';` → `'v52'`…), ainsi que `APP_VERSION` en haut de `index.html` (affichée sur l'accueil), sans changer le préfixe.
 
 ## Bonnes pratiques
 
