@@ -1,8 +1,8 @@
 {
  "format": "agri-garden-caisse/ticket",
  "formatVersion": 1,
- "version": 20,
- "majLe": "2026-12-08T16:21:27.949Z",
+ "version": 21,
+ "majLe": "2026-12-08T16:21:39.468Z",
  "majPar": "admin",
  "ticket": {
   "logoTaille": "moyen",
@@ -31,7 +31,7 @@
   "separateur": "-",
   "tauxTVA": 6,
   "merci": "Merci et joyeuses fêtes ! Xavier",
-  "saison": "Echanger ce ticket contre un vin chaud lors de la Guinguette de Noël à Spy les 10,11,12 et 13 décembre à la pépinière de Spy.",
+  "saison": "Echanger ce ticket contre un vin chaud lors de la Guinguette de Noël à Spy les 10,11,12 et 13 décembre à la pépinière de Spy..",
   "saisonDu": "26/11",
   "saisonAu": "13/12",
   "message": "",
