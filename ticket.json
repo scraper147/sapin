@@ -1,8 +1,8 @@
 {
  "format": "agri-garden-caisse/ticket",
  "formatVersion": 1,
- "version": 18,
- "majLe": "2026-11-28T18:14:13.779Z",
+ "version": 19,
+ "majLe": "2026-12-08T16:21:25.322Z",
  "majPar": "admin",
  "ticket": {
   "logoTaille": "moyen",
@@ -18,7 +18,7 @@
   "telephone": "0494 36 36 74",
   "email": "vaerman_xavier@hotmail.com",
   "tva": "BE 0782.523.348",
-  "site": "",
+  "site": "Agri-garden.com",
   "messageEntete": "",
   "afficher": {
    "numero": true,
