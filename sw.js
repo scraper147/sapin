@@ -6,7 +6,7 @@
 // Préfixe propre à CETTE caisse : plusieurs caisses partagent l'adresse <compte>.github.io,
 // il ne faut jamais toucher aux caches des autres.
 var PREFIX = 'caisse-agri-garden-';
-var CACHE = PREFIX + 'v51';
+var CACHE = PREFIX + 'v52';
 var FILES = ['./', './index.html', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png'];
 
@@ -24,6 +24,8 @@ self.addEventListener('activate', function (e) {
 
 self.addEventListener('fetch', function (e) {
   if (e.request.method !== 'GET' || new URL(e.request.url).origin !== location.origin) return;
+  // Fichiers publiés par l'Admin : jamais de copie en cache ni de page de secours, l'app gère elle-même l'absence de réseau
+  if (/\/(ticket|offres)\.json$/.test(new URL(e.request.url).pathname)) return;
   e.respondWith(new Promise(function (resolve) {
     var done = false;
     function fromCache() {
