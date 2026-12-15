@@ -66,6 +66,7 @@ Une fois configurée :
   - **mention ☁ dans l'en-tête de la caisse**, sous le point de vente et la date (« À jour 14:32 », « Envoi prévu », « En attente de réseau », « Envoi auto inactif ») ;
   - toucher le bandeau ou la mention ouvre la fenêtre GitHub.
 - **Envoyer à la main** : **⋮ → Envoyer maintenant** (ventes du jour, la tuile rappelle l'état de l'envoi), ou **Envoyer sur GitHub / Renvoyer sur GitHub** dans « Ventes des jours précédents » (à côté de **Télécharger** ; si la tablette est verrouillée, la phrase est demandée puis le jour est envoyé).
+- **Tout renvoyer sur GitHub** (v53), en haut de « Ventes des jours précédents » : renvoie tous les jours encore sur la tablette, même ceux déjà envoyés (confirmation, progression « 3 / 12 », bilan à la fin). La fenêtre indique combien de jours ne sont pas encore envoyés, et chaque ligne « pas encore envoyé » ou « modifié depuis l'envoi » en rouge. Un jour refusé par GitHub n'empêche plus l'envoi des jours suivants (automatique comme manuel) ; l'envoi s'arrête seulement sans internet ou si l'accès est refusé.
 - **Jeton refusé** (expiré ou révoqué) : la tablette oublie le jeton, le bandeau devient rouge. Installer une nouvelle version de la caisse avec la nouvelle clé, puis déverrouiller à nouveau.
 - Fichier : `<GH_DOSSIER>/ventes/AAAA-MM-JJ_<point de vente>_<nom>_<appareil>.json` (même contenu que l'export ; sous-dossier `ventes/` depuis la v42, avant à la racine de `<GH_DOSSIER>/` : à la mise à jour, chaque jour encore sur la tablette et déjà envoyé est renvoyé dans `ventes/` et l'ancien fichier supprimé ; les jours plus anciens restent à l'ancien emplacement, l'App admin lit les deux) ; l'identifiant de l'appareil évite que deux tablettes du même point de vente s'écrasent ; chaque envoi remplace le fichier de cette tablette pour ce jour. Si le point de vente de la tablette change, l'ancien fichier du jour est supprimé.
 - Un jour envoyé compte comme exporté : il peut ensuite être effacé de la tablette.
@@ -223,7 +224,7 @@ Les ventes, l'export et le catalogue fonctionnent de la même façon sur les deu
 
 Remplacez les fichiers sur GitHub (**Add file → Upload files**, puis **Commit**) : `index.html`, `sw.js`, `README.md` (et `manifest.webmanifest` / `icons` s'ils ont changé). **Jamais `catalogue.json`** : il appartient à l'app Admin.
 Les tablettes prennent la nouvelle version la prochaine fois qu'elles ouvrent l'app avec du réseau.
-**À chaque nouvelle version, augmentez le numéro de cache dans `sw.js`** (actuellement `var CACHE = PREFIX + 'v52';` → `'v53'`…), ainsi que `APP_VERSION` en haut de `index.html` (affichée sur l'accueil), sans changer le préfixe.
+**À chaque nouvelle version, augmentez le numéro de cache dans `sw.js`** (actuellement `var CACHE = PREFIX + 'v53';` → `'v54'`…), ainsi que `APP_VERSION` en haut de `index.html` (affichée sur l'accueil), sans changer le préfixe.
 
 ## Bonnes pratiques
 
